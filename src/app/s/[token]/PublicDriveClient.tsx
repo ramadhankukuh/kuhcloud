@@ -84,7 +84,7 @@ export default function PublicDriveClient({ token, rootName }: { token: string; 
         <div className="brand"><Icon n="cloud" size={32} /><span>KuhCloud</span></div>
       </header>
       <main className="panel public-panel">
-        <div className="storage-alert" role="alert">Jika penyimpanan pada cloud penuh, file ini akan terhapus secara otomatis. Harap untuk mengunduh jika file penting.</div>
+        <div className="storage-alert" role="alert">Catatan Pengguna iOS (iPhone/iPad/Mac): File media akan diunduh ke aplikasi Files bawaan iOS terlebih dahulu. Untuk memindahkannya langsung ke Galeri Foto, buka daftar unduhan di Safari/Chrome, ketuk ikon Bagikan, lalu pilih opsi Simpan</div>
         <div className="bar-top">
           <div className="crumbs">
             <button className={parts.length ? "" : "cur"} onClick={() => setPath("")}>{rootName}</button>
